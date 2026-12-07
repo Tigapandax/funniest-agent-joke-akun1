@@ -3,7 +3,7 @@ import { join } from "node:path";
 
 // One-Liner Open: The Funniest AI Agent Joke: one line, at most 280 characters.
 const ENTRY =
-  "My agent asked permission to ask permission, then did it anyway, then apologized in the summary.";
+  "My agent asked permission to ask permission, did it anyway, then apologized in the summary.";
 const MAX = 280;
 
 function validate(s: string): void {
